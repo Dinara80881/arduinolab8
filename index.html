@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <meta name="description" content="ArduinoLab 8 — 8-сыныпқа арналған Arduino Uno және Tinkercad Circuits бойынша 15 интерактивті зертханалық жұмыс." />
+  <title>ArduinoLab 8 — Интерактивті зертханалық жұмыстар</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="Сабақтар навигациясы">
+      <div class="brand" role="button" tabindex="0" data-home>
+        <div class="brand-mark" aria-hidden="true"><svg width="31" height="31" viewBox="0 0 31 31" fill="none"><rect x="6.2" y="6.2" width="18.6" height="18.6" rx="4" stroke="currentColor" stroke-width="1.7"/><rect x="11.5" y="11.5" width="8" height="8" rx="1.5" stroke="currentColor" stroke-width="1.5"/><path d="M2 11h4M2 19h4M25 11h4M25 19h4M11 2v4M19 2v4M11 25v4M19 25v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></div>
+        <div><strong>ArduinoLab <b>8</b></strong><span>Цифрлық зертхана</span></div>
+      </div>
+      <div class="side-label">ОҚУ БАҒДАРЛАМАСЫ</div>
+      <div class="side-scroll" id="sidebarLessons"></div>
+      <div class="sidebar-bottom">
+        <div class="progress-title"><span>Менің прогресім</span><strong id="sidePercent">0%</strong></div>
+        <div class="progress-track"><span id="sideProgress"></span></div>
+        <p><span id="sideDoneCount">0</span> / 15 жұмыс аяқталған</p>
+        <button type="button" class="side-settings" data-action="progress"><span>☷</span> Прогресс және баға</button>
+      </div>
+    </aside>
+    <div class="overlay" id="mobileOverlay" hidden></div>
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button type="button" class="icon-btn mobile-menu" id="menuBtn" aria-label="Мәзірді ашу">☰</button>
+          <div class="breadcrumbs"><span>8-СЫНЫП</span><span class="bc-chevron">/</span><span id="crumbCurrent">Басты бет</span></div>
+        </div>
+        <div class="topbar-right">
+          <span class="offline-pill"><span class="green-dot"></span> Офлайн қолдауы бар</span>
+          <a class="top-link" href="https://www.tinkercad.com/" target="_blank" rel="noopener noreferrer">Tinkercad ашу <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div id="root" aria-live="polite"></div>
+      <footer class="site-footer"><span>ArduinoLab 8 · Әдістемелік құрал негізінде</span><span>Автор: Есмагамбетова Д.А. · 2026</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/data.js"></script>
+  <script src="assets/quiz.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
